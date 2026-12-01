@@ -1,8 +1,47 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "budget": 900000,
  "source": "Funda favorites pages 1-6",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-gooise-kant-298/80057032/",
+   "a": "Gooise Kant 298",
+   "pc": "1104",
+   "t": "Amsterdam",
+   "price": 699500,
+   "liv": 121,
+   "plot": 153,
+   "beds": 4,
+   "lab": "A",
+   "yard": "unknown",
+   "bg": null
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-442/80055755/",
+   "a": "Geerdinkhof 442",
+   "pc": "1103",
+   "t": "Amsterdam",
+   "price": 775000,
+   "liv": 146,
+   "plot": 176,
+   "beds": 4,
+   "lab": "A",
+   "yard": "unknown",
+   "bg": null
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-437/80056653/",
+   "a": "Geerdinkhof 437",
+   "pc": "1103",
+   "t": "Amsterdam",
+   "price": 700000,
+   "liv": 143,
+   "plot": 288,
+   "beds": 4,
+   "lab": "B",
+   "yard": "no",
+   "bg": 63
+  },
   {
    "u": "https://www.funda.nl/detail/koop/almere/huis-guadeloupestraat-24/89736648/",
    "a": "Guadeloupestraat 24",
@@ -392,19 +431,6 @@
    "lab": "A+",
    "yard": "no",
    "bg": 55
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-wim-schuhmacherhof-38/44673703/",
-   "a": "Wim Schuhmacherhof 38",
-   "pc": "1328",
-   "t": "Almere",
-   "price": 825000,
-   "liv": 212,
-   "plot": 446,
-   "beds": 5,
-   "lab": "A",
-   "yard": "yes",
-   "bg": 288
   },
   {
    "u": "https://www.funda.nl/detail/koop/almere/huis-gershwinstraat-1/80036611/",
