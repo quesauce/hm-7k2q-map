@@ -1,8 +1,34 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "budget": 900000,
- "source": "Funda favorites pages 1-6",
+ "source": "Funda favorites pages 1-4",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/almere/huis-saturnussingel-500/80057343/",
+   "a": "Saturnussingel 500",
+   "pc": "1363",
+   "t": "Almere",
+   "price": 675000,
+   "liv": 145,
+   "plot": 165,
+   "beds": 3,
+   "lab": "A+",
+   "yard": "unknown",
+   "bg": null
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/weesp/huis-jan-van-beverenstraat-9/44693821/",
+   "a": "Jan van Beverenstraat 9",
+   "pc": "1382",
+   "t": "Weesp",
+   "price": 885000,
+   "liv": 143,
+   "plot": 147,
+   "beds": 5,
+   "lab": "A",
+   "yard": "no",
+   "bg": 73
+  },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-gooise-kant-298/80057032/",
    "a": "Gooise Kant 298",
@@ -43,45 +69,6 @@
    "bg": 63
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-guadeloupestraat-24/89736648/",
-   "a": "Guadeloupestraat 24",
-   "pc": "1339",
-   "t": "Almere",
-   "price": 695000,
-   "liv": 178,
-   "plot": 299,
-   "beds": 4,
-   "lab": "B",
-   "yard": "unknown",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-plecht-25/80823871/",
-   "a": "Plecht 25",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 860000,
-   "liv": 177,
-   "plot": 263,
-   "beds": 4,
-   "lab": "A",
-   "yard": "unknown",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-citroenstraat-14/80012811/",
-   "a": "Citroenstraat 14",
-   "pc": "1326",
-   "t": "Almere",
-   "price": 825000,
-   "liv": 151,
-   "plot": 498,
-   "beds": 4,
-   "lab": "B",
-   "yard": "likely",
-   "bg": null
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-fort-vreeswijkhof-12/44698928/",
    "a": "Fort Vreeswijkhof 12",
    "pc": "1384",
@@ -95,84 +82,6 @@
    "bg": 61
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-lindengouw-136/44697177/",
-   "a": "Lindengouw 136",
-   "pc": "1351",
-   "t": "Almere",
-   "price": 695000,
-   "liv": 185,
-   "plot": 609,
-   "beds": 5,
-   "lab": "C",
-   "yard": "likely",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-leendert-valstarstraat-23/80059801/",
-   "a": "Leendert Valstarstraat 23",
-   "pc": "1318",
-   "t": "Almere",
-   "price": 645000,
-   "liv": 146,
-   "plot": 227,
-   "beds": 4,
-   "lab": "A",
-   "yard": "no",
-   "bg": 95
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-youri-egorovweg-3/44696498/",
-   "a": "Youri Egorovweg 3",
-   "pc": "1311",
-   "t": "Almere",
-   "price": 900000,
-   "liv": 215,
-   "plot": 326,
-   "beds": 7,
-   "lab": "A+",
-   "yard": "no",
-   "bg": 98
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-kromgouw-96/44696590/",
-   "a": "Kromgouw 96",
-   "pc": "1352",
-   "t": "Almere",
-   "price": 835000,
-   "liv": 169,
-   "plot": 251,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 78
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-gerard-philipestraat-7/44684818/",
-   "a": "Gérard Philipestraat 7",
-   "pc": "1325",
-   "t": "Almere",
-   "price": 825000,
-   "liv": 194,
-   "plot": 497,
-   "beds": 6,
-   "lab": "A",
-   "yard": "yes",
-   "bg": 224
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-de-horizon-55/44684884/",
-   "a": "De Horizon 55",
-   "pc": "1349",
-   "t": "Almere",
-   "price": 925000,
-   "liv": 140,
-   "plot": 1212,
-   "beds": 4,
-   "lab": "A+++",
-   "yard": "nc",
-   "bg": null
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-polluxstraat-1/80047380/",
    "a": "Polluxstraat 1",
    "pc": "1363",
@@ -182,19 +91,6 @@
    "plot": 175,
    "beds": 3,
    "lab": "A",
-   "yard": "nc",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-robijnplantsoen-5/44680157/",
-   "a": "Robijnplantsoen 5",
-   "pc": "1339",
-   "t": "Almere",
-   "price": 675000,
-   "liv": 177,
-   "plot": 388,
-   "beds": 4,
-   "lab": "A++",
    "yard": "nc",
    "bg": null
   },
@@ -212,19 +108,6 @@
    "bg": null
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-blikveldweg-19/80034196/",
-   "a": "Blikveldweg 19",
-   "pc": "1359",
-   "t": "Almere",
-   "price": 925000,
-   "liv": 168,
-   "plot": 311,
-   "beds": 5,
-   "lab": "A",
-   "yard": "nc",
-   "bg": null
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-blikveldweg-31/80963858/",
    "a": "Blikveldweg 31",
    "pc": "1359",
@@ -234,45 +117,6 @@
    "plot": 295,
    "beds": 3,
    "lab": "B",
-   "yard": "nc",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-marsupilamihof-17/44657009/",
-   "a": "Marsupilamihof 17",
-   "pc": "1336",
-   "t": "Almere",
-   "price": 750000,
-   "liv": 138,
-   "plot": 426,
-   "beds": 4,
-   "lab": "A",
-   "yard": "nc",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-sabapier-11/44529680/",
-   "a": "Sabapier 11",
-   "pc": "1339",
-   "t": "Almere",
-   "price": 700000,
-   "liv": 167,
-   "plot": 157,
-   "beds": 5,
-   "lab": "A",
-   "yard": "nc",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-jozef-israelslaan-202/44686873/",
-   "a": "Jozef Israëlslaan 202",
-   "pc": "1328",
-   "t": "Almere",
-   "price": 500000,
-   "liv": 141,
-   "plot": 292,
-   "beds": 4,
-   "lab": "A",
    "yard": "nc",
    "bg": null
   },
@@ -287,45 +131,6 @@
    "beds": 3,
    "lab": "A",
    "yard": "nc",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-aan-de-wind-8/44571979/",
-   "a": "Aan de Wind 8",
-   "pc": "1316",
-   "t": "Almere",
-   "price": 697500,
-   "liv": 148,
-   "plot": 368,
-   "beds": 3,
-   "lab": "A",
-   "yard": "no",
-   "bg": 63
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-jozef-israelslaan-106/44674445/",
-   "a": "Jozef Israëlslaan 106",
-   "pc": "1318",
-   "t": "Almere",
-   "price": 645000,
-   "liv": 185,
-   "plot": 315,
-   "beds": 4,
-   "lab": "A+",
-   "yard": "no",
-   "bg": 74
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-razeil-8/44660663/",
-   "a": "Razeil 8",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 695000,
-   "liv": 163,
-   "plot": 309,
-   "beds": 5,
-   "lab": "A+",
-   "yard": "likely",
    "bg": null
   },
   {
@@ -368,32 +173,6 @@
    "bg": null
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-fellinilaan-11/44672747/",
-   "a": "Fellinilaan 11",
-   "pc": "1325",
-   "t": "Almere",
-   "price": 637500,
-   "liv": 164,
-   "plot": 212,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 83
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-olstgracht-36/44674116/",
-   "a": "Olstgracht 36",
-   "pc": "1324",
-   "t": "Almere",
-   "price": 500000,
-   "liv": 164,
-   "plot": 164,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 66
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-balderstraat-26/80037195/",
    "a": "Balderstraat 26",
    "pc": "1363",
@@ -433,19 +212,6 @@
    "bg": 55
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-gershwinstraat-1/80036611/",
-   "a": "Gershwinstraat 1",
-   "pc": "1323",
-   "t": "Almere",
-   "price": 565000,
-   "liv": 124,
-   "plot": 197,
-   "beds": 4,
-   "lab": "A",
-   "yard": "unknown",
-   "bg": null
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-schaakveld-37/44670336/",
    "a": "Schaakveld 37",
    "pc": "1359",
@@ -472,45 +238,6 @@
    "bg": null
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-aegirstraat-1/44678415/",
-   "a": "Aegirstraat 1",
-   "pc": "1363",
-   "t": "Almere",
-   "price": 900000,
-   "liv": 210,
-   "plot": 386,
-   "beds": 5,
-   "lab": "A",
-   "yard": "yes",
-   "bg": 139
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-marnix-gijsenstraat-13/80031462/",
-   "a": "Marnix Gijsenstraat 13",
-   "pc": "1321",
-   "t": "Almere",
-   "price": 695000,
-   "liv": 145,
-   "plot": 365,
-   "beds": 4,
-   "lab": "A",
-   "yard": "yes",
-   "bg": 200
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-contrabasweg-56/44675523/",
-   "a": "Contrabasweg 56",
-   "pc": "1312",
-   "t": "Almere",
-   "price": 540000,
-   "liv": 137,
-   "plot": 139,
-   "beds": 4,
-   "lab": "A+",
-   "yard": "no",
-   "bg": 40
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-roemeniestraat-87/80872985/",
    "a": "Roemeniëstraat 87",
    "pc": "1362",
@@ -522,58 +249,6 @@
    "lab": "A++",
    "yard": "unknown",
    "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-stellingsteek-1/44563582/",
-   "a": "Stellingsteek 1",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 750000,
-   "liv": 145,
-   "plot": 237,
-   "beds": 4,
-   "lab": "A",
-   "yard": "no",
-   "bg": 88
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-achtknoop-6/44653494/",
-   "a": "Achtknoop 6",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 800000,
-   "liv": 177,
-   "plot": 288,
-   "beds": 4,
-   "lab": "A++",
-   "yard": "yes",
-   "bg": 120
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-stopperknoop-22/44666146/",
-   "a": "Stopperknoop 22",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 725000,
-   "liv": 184,
-   "plot": 207,
-   "beds": 2,
-   "lab": "A++",
-   "yard": "no",
-   "bg": 74
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-stopperknoop-27/80020891/",
-   "a": "Stopperknoop 27",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 750000,
-   "liv": 152,
-   "plot": 267,
-   "beds": 4,
-   "lab": "A+",
-   "yard": "no",
-   "bg": 95
   },
   {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-herensingel-186/44545759/",
@@ -652,19 +327,6 @@
    "lab": "A+",
    "yard": "no",
    "bg": 69
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-vissersknoop-38/80025911/",
-   "a": "Vissersknoop 38",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 749000,
-   "liv": 165,
-   "plot": 318,
-   "beds": 7,
-   "lab": "A+",
-   "yard": "yes",
-   "bg": 106
   },
   {
    "u": "https://www.funda.nl/detail/koop/almere/huis-nikestraat-4/44669814/",
@@ -771,19 +433,6 @@
    "bg": 61
   },
   {
-   "u": "https://www.funda.nl/detail/koop/muiderberg/huis-de-maar-17/80976152/",
-   "a": "De Maar 17",
-   "pc": "1399",
-   "t": "Muiderberg",
-   "price": 678000,
-   "liv": 120,
-   "plot": 168,
-   "beds": 4,
-   "lab": "C",
-   "yard": "no",
-   "bg": 76
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-symfoniestraat-24/44651002/",
    "a": "Symfoniestraat 24",
    "pc": "1312",
@@ -823,19 +472,6 @@
    "bg": null
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-plecht-4/44531959/",
-   "a": "Plecht 4",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 850000,
-   "liv": 170,
-   "plot": 284,
-   "beds": 4,
-   "lab": "A",
-   "yard": "no",
-   "bg": 90
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-molenlaan-20/80904937/",
    "a": "Molenlaan 20",
    "pc": "1401",
@@ -873,19 +509,6 @@
    "lab": "A",
    "yard": "no",
    "bg": 16
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-slipsteek-22/44528099/",
-   "a": "Slipsteek 22",
-   "pc": "1319",
-   "t": "Almere",
-   "price": 895000,
-   "liv": 158,
-   "plot": 415,
-   "beds": 3,
-   "lab": "A++",
-   "yard": "yes",
-   "bg": 150
   },
   {
    "u": "https://www.funda.nl/detail/koop/muiden/huis-muyderban-14/44579502/",
