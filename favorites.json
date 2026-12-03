@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "budget": 900000,
  "source": "Funda favorites pages 1-4",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-76/44690304/",
+   "a": "Geerdinkhof 76",
+   "pc": "1103",
+   "t": "Amsterdam",
+   "price": 735000,
+   "liv": 133,
+   "plot": 198,
+   "beds": 4,
+   "lab": "A+",
+   "yard": "no",
+   "bg": 74
+  },
   {
    "u": "https://www.funda.nl/detail/koop/almere/huis-saturnussingel-500/80057343/",
    "a": "Saturnussingel 500",
