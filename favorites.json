@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "budget": 900000,
  "source": "Funda favorites pages 1-4",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-egoli-95/44589117/",
+   "a": "EGoli 95",
+   "pc": "1103",
+   "t": "Amsterdam",
+   "price": 998000,
+   "liv": 145,
+   "plot": 245,
+   "beds": 2,
+   "lab": "A+++",
+   "yard": "no",
+   "bg": 82
+  },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-76/44690304/",
    "a": "Geerdinkhof 76",
@@ -147,19 +160,6 @@
    "bg": null
   },
   {
-   "u": "https://www.funda.nl/detail/koop/almere/huis-symfoniestraat-33/44534586/",
-   "a": "Symfoniestraat 33",
-   "pc": "1312",
-   "t": "Almere",
-   "price": 875000,
-   "liv": 160,
-   "plot": 448,
-   "beds": 5,
-   "lab": "A",
-   "yard": "unknown",
-   "bg": null
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/almere/huis-cissy-van-marxveldtstraat-67/44560023/",
    "a": "Cissy van Marxveldtstraat 67",
    "pc": "1321",
@@ -197,19 +197,6 @@
    "lab": "A",
    "yard": "yes",
    "bg": 119
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/weesp/huis-fort-abcoudestraat-19/80049358/",
-   "a": "Fort Abcoudestraat 19",
-   "pc": "1384",
-   "t": "Weesp",
-   "price": 850000,
-   "liv": 133,
-   "plot": 128,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 59
   },
   {
    "u": "https://www.funda.nl/detail/koop/almere/huis-beneluxlaan-610/80037099/",
