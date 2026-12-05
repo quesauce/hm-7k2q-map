@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "budget": 900000,
  "source": "Funda favorites pages 1-4",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/muiden/huis-achterlader-8/44690063/",
+   "a": "Achterlader 8",
+   "pc": "1398",
+   "t": "Muiden",
+   "price": 915000,
+   "liv": 144,
+   "plot": 162,
+   "beds": 4,
+   "lab": "A+++",
+   "yard": "no",
+   "bg": 61
+  },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-egoli-95/44589117/",
    "a": "EGoli 95",
