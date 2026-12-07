@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "budget": 900000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/muiden/huis-achterlader-10/44504072/",
+   "a": "Achterlader 10",
+   "pc": "1398",
+   "t": "Muiden",
+   "price": 975000,
+   "liv": 144,
+   "plot": 159,
+   "beds": 4,
+   "lab": "A+++",
+   "yard": "no",
+   "bg": 61
+  },
   {
    "u": "https://www.funda.nl/detail/koop/diemen/huis-groote-peel-40/44663952/",
    "a": "Groote Peel 40",
@@ -108,19 +121,6 @@
    "bg": 74
   },
   {
-   "u": "https://www.funda.nl/detail/koop/weesp/huis-jan-van-beverenstraat-9/44693821/",
-   "a": "Jan van Beverenstraat 9",
-   "pc": "1382",
-   "t": "Weesp",
-   "price": 885000,
-   "liv": 143,
-   "plot": 147,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 73
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-gooise-kant-298/80057032/",
    "a": "Gooise Kant 298",
    "pc": "1104",
@@ -158,19 +158,6 @@
    "lab": "B",
    "yard": "no",
    "bg": 63
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/weesp/huis-fort-vreeswijkhof-12/44698928/",
-   "a": "Fort Vreeswijkhof 12",
-   "pc": "1384",
-   "t": "Weesp",
-   "price": 900000,
-   "liv": 141,
-   "plot": 145,
-   "beds": 4,
-   "lab": "A",
-   "yard": "no",
-   "bg": 61
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-van-lijndenlaan-29/44680585/",
@@ -249,19 +236,6 @@
    "lab": "A",
    "yard": "no",
    "bg": 72
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/diemen/huis-klipperweg-34/44543713/",
-   "a": "Klipperweg 34",
-   "pc": "1113",
-   "t": "Diemen",
-   "price": 975000,
-   "liv": 189,
-   "plot": 170,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 44
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-krombekstraat-93/80969833/",
