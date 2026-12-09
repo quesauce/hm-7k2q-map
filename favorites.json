@@ -1,8 +1,47 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "budget": 900000,
- "source": "Funda favorites pages 1-3",
+ "source": "Funda favorites pages 1-2",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/naarden/huis-galerij-11/44575951/",
+   "a": "Galerij 11",
+   "pc": "1411",
+   "t": "Naarden",
+   "price": 958000,
+   "liv": 189,
+   "plot": 441,
+   "beds": 4,
+   "lab": "A",
+   "yard": "yes",
+   "bg": 240
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/naarden/huis-kuyperlaan-58/44698004/",
+   "a": "Kuyperlaan 58",
+   "pc": "1412",
+   "t": "Naarden",
+   "price": 845000,
+   "liv": 148,
+   "plot": 267,
+   "beds": 4,
+   "lab": "A",
+   "yard": "yes",
+   "bg": 110
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/naarden/huis-heemskerklaan-35/44607461/",
+   "a": "Heemskerklaan 35",
+   "pc": "1412",
+   "t": "Naarden",
+   "price": 900000,
+   "liv": 127,
+   "plot": 340,
+   "beds": 3,
+   "lab": "C",
+   "yard": "no",
+   "bg": 66
+  },
   {
    "u": "https://www.funda.nl/detail/koop/muiden/huis-achterlader-10/44504072/",
    "a": "Achterlader 10",
@@ -43,19 +82,6 @@
    "bg": 77
   },
   {
-   "u": "https://www.funda.nl/detail/koop/muiden/huis-kruitmolen-39/43331008/",
-   "a": "Kruitmolen 39",
-   "pc": "1398",
-   "t": "Muiden",
-   "price": 919000,
-   "liv": 147,
-   "plot": 165,
-   "beds": 4,
-   "lab": "A+++",
-   "yard": "nc",
-   "bg": null
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-willem-gertenbachstraat-74/80063363/",
    "a": "Willem Gertenbachstraat 74",
    "pc": "1106",
@@ -80,19 +106,6 @@
    "lab": "A",
    "yard": "no",
    "bg": 70
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/muiden/huis-achterlader-8/44690063/",
-   "a": "Achterlader 8",
-   "pc": "1398",
-   "t": "Muiden",
-   "price": 915000,
-   "liv": 144,
-   "plot": 162,
-   "beds": 4,
-   "lab": "A+++",
-   "yard": "no",
-   "bg": 61
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-76/44690304/",
@@ -134,19 +147,6 @@
    "bg": null
   },
   {
-   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-437/80056653/",
-   "a": "Geerdinkhof 437",
-   "pc": "1103",
-   "t": "Amsterdam",
-   "price": 700000,
-   "liv": 143,
-   "plot": 288,
-   "beds": 4,
-   "lab": "B",
-   "yard": "no",
-   "bg": 63
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-van-lijndenlaan-29/44680585/",
    "a": "van Lijndenlaan 29",
    "pc": "1412",
@@ -157,19 +157,6 @@
    "beds": 5,
    "lab": "B",
    "yard": "nc",
-   "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/bussum/huis-albrechtlaan-1/44663783/",
-   "a": "Albrechtlaan 1",
-   "pc": "1404",
-   "t": "Bussum",
-   "price": 825000,
-   "liv": 207,
-   "plot": 178,
-   "beds": 5,
-   "lab": "A+++",
-   "yard": "unknown",
    "bg": null
   },
   {
@@ -249,19 +236,6 @@
    "lab": "A",
    "yard": "unknown",
    "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-596/80908386/",
-   "a": "Geerdinkhof 596",
-   "pc": "1103",
-   "t": "Amsterdam",
-   "price": 750000,
-   "liv": 160,
-   "plot": 280,
-   "beds": 4,
-   "lab": "B",
-   "yard": "no",
-   "bg": 92
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-jan-nautahof-64/44654169/",
