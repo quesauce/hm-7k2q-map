@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "budget": 900000,
  "source": "Funda favorites pages 1-2",
  "favorites": [
@@ -37,7 +37,7 @@
    "price": 900000,
    "liv": 127,
    "plot": 340,
-   "beds": 3,
+   "beds": 4,
    "lab": "C",
    "yard": "no",
    "bg": 66
