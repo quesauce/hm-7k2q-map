@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "budget": 900000,
  "source": "Funda favorites pages 1-2",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/weesp/huis-singel-53/44604510/",
+   "a": "Singel 53",
+   "pc": "1381",
+   "t": "Weesp",
+   "price": 795000,
+   "liv": 141,
+   "plot": 431,
+   "beds": 3,
+   "lab": "E",
+   "yard": "yes",
+   "bg": 261
+  },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-galerij-11/44575951/",
    "a": "Galerij 11",
@@ -15,19 +28,6 @@
    "lab": "A",
    "yard": "yes",
    "bg": 240
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/naarden/huis-kuyperlaan-58/44698004/",
-   "a": "Kuyperlaan 58",
-   "pc": "1412",
-   "t": "Naarden",
-   "price": 845000,
-   "liv": 148,
-   "plot": 267,
-   "beds": 4,
-   "lab": "A",
-   "yard": "yes",
-   "bg": 110
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-heemskerklaan-35/44607461/",
