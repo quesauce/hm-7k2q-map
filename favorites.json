@@ -1,8 +1,73 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "budget": 900000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-komijnstraat-47/80999911/",
+   "a": "Komijnstraat 47",
+   "pc": "1104",
+   "t": "Amsterdam",
+   "price": 624999,
+   "liv": 164,
+   "plot": 134,
+   "beds": 6,
+   "lab": "A",
+   "yard": "nc",
+   "bg": null
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-kouwenoordweg-6/44674511/",
+   "a": "Kouwenoordweg 6",
+   "pc": "1104",
+   "t": "Amsterdam",
+   "price": 715000,
+   "liv": 165,
+   "plot": 136,
+   "beds": 5,
+   "lab": "A+",
+   "yard": "nc",
+   "bg": null
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-komijnstraat-55/89753411/",
+   "a": "Komijnstraat 55",
+   "pc": "1104",
+   "t": "Amsterdam",
+   "price": 675000,
+   "liv": 142,
+   "plot": 148,
+   "beds": 4,
+   "lab": "A",
+   "yard": "no",
+   "bg": 48
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-437/80056653/",
+   "a": "Geerdinkhof 437",
+   "pc": "1103",
+   "t": "Amsterdam",
+   "price": 700000,
+   "liv": 143,
+   "plot": 288,
+   "beds": 4,
+   "lab": "B",
+   "yard": "no",
+   "bg": 63
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/weesp/huis-waarschapsstraat-1-c/43358909/",
+   "a": "Waarschapsstraat 1-C",
+   "pc": "1382",
+   "t": "Weesp",
+   "price": 895000,
+   "liv": 156,
+   "plot": 257,
+   "beds": 3,
+   "lab": "B",
+   "yard": "no",
+   "bg": 88
+  },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-comeniuslaan-45/44549164/",
    "a": "Comeniuslaan 45",
@@ -119,19 +184,6 @@
    "lab": "A",
    "yard": "nc",
    "bg": null
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-477/44683480/",
-   "a": "Geerdinkhof 477",
-   "pc": "1103",
-   "t": "Amsterdam",
-   "price": 725000,
-   "liv": 156,
-   "plot": 176,
-   "beds": 4,
-   "lab": "A",
-   "yard": "no",
-   "bg": 70
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-76/44690304/",
