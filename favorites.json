@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "budget": 900000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-596/80908386/",
+   "a": "Geerdinkhof 596",
+   "pc": "1103",
+   "t": "Amsterdam",
+   "price": 750000,
+   "liv": 160,
+   "plot": 280,
+   "beds": 4,
+   "lab": "B",
+   "yard": "no",
+   "bg": 92
+  },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-komijnstraat-47/80999911/",
    "a": "Komijnstraat 47",
