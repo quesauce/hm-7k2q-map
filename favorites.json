@@ -1,8 +1,47 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "budget": 900000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/naarden/huis-lisztlaan-2/44606602/",
+   "a": "Lisztlaan 2",
+   "pc": "1411",
+   "t": "Naarden",
+   "price": 1000000,
+   "liv": 187,
+   "plot": 301,
+   "beds": 5,
+   "lab": "B",
+   "yard": "yes",
+   "bg": 102
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/naarden/huis-juliana-van-stolberglaan-24/44619428/",
+   "a": "Juliana van Stolberglaan 24",
+   "pc": "1412",
+   "t": "Naarden",
+   "price": 950000,
+   "liv": 163,
+   "plot": 544,
+   "beds": 4,
+   "lab": "C",
+   "yard": "unknown",
+   "bg": null
+  },
+  {
+   "u": "https://www.funda.nl/detail/koop/muiden/huis-de-kogge-5/44610655/",
+   "a": "de Kogge 5",
+   "pc": "1398",
+   "t": "Muiden",
+   "price": 595000,
+   "liv": 142,
+   "plot": 191,
+   "beds": 4,
+   "lab": "B",
+   "yard": "no",
+   "bg": 94
+  },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-596/80908386/",
    "a": "Geerdinkhof 596",
