@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "budget": 900000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/bussum/huis-antoni-van-leeuwenhoekweg-39/44651676/",
+   "a": "Antoni van Leeuwenhoekweg 39",
+   "pc": "1401",
+   "t": "Bussum",
+   "price": 850000,
+   "liv": 134,
+   "plot": 197,
+   "beds": 4,
+   "lab": "C",
+   "yard": "no",
+   "bg": 63
+  },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-lisztlaan-2/44606602/",
    "a": "Lisztlaan 2",
