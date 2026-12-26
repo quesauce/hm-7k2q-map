@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-26",
  "budget": 900000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
+  {
+   "u": "https://www.funda.nl/detail/koop/muiden/huis-singelstraat-47/43317136/",
+   "a": "Singelstraat 47",
+   "pc": "1398",
+   "t": "Muiden",
+   "price": 910000,
+   "liv": 149,
+   "plot": 114,
+   "beds": 5,
+   "lab": "A+++",
+   "yard": "no",
+   "bg": 36
+  },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-antoni-van-leeuwenhoekweg-39/44651676/",
    "a": "Antoni van Leeuwenhoekweg 39",
