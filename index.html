@@ -734,6 +734,8 @@ const SRC=[
  {k:'fo',n:'Funda only',ring:false}];
 const src=f=>f.mv===true?'mv':'fo';
 const MOC='#7a3ff2';
+const MVURL='https://move.nl/dossier-overzicht';
+const mvBtn=f=>`<a class="btn alt" href="${MVURL}" target="_blank" rel="noopener" title="Sign in, open your searcher dossier and search for ${esc(f.a)}">Find it in your Move.nl search ↗</a><p style="margin:4px 0 0;font-size:12px;color:var(--mute)">Opens your Move.nl dossiers (sign-in needed). Open the searcher dossier and search for “${esc(f.a)}”.</p>`;
 const cat=f=>f.price>BUDGET?'over':f.yard==='yes'?'yes':f.yard==='likely'?'likely':f.yard==='no'?'no':'unk';
 const eur=n=>'€'+Math.abs(n).toLocaleString('en-US');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -758,7 +760,8 @@ function popup(f){
  <tr><td>Bedrooms</td><td>${f.beds}</td></tr><tr><td>Energy label</td><td>${f.lab||'Not listed'}</td></tr>
  <tr><td>Move.nl search</td><td>${f.mv===true?'Yes, also in the makelaar\'s search':f.mv===false?'No':'Not checked yet'}</td></tr></table>
  <a class="btn" href="${f.u}" target="_blank" rel="noopener">Open listing on Funda ↗</a>
- <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>`;
+ <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+ ${f.mv===true?mvBtn(f):''}</div>`;
 }
 function popMo(f){
  const room=BUDGET-f.price,q=encodeURIComponent(f.a+', '+f.pc+' '+f.t+', Netherlands');
@@ -768,7 +771,8 @@ function popMo(f){
  <table><tr><td>Asking price</td><td><b>${eur(f.price)}</b>${f.von?' v.o.n.':''}</td></tr><tr><td>Room to bid</td><td style="color:${room<0?'#d2412f':'inherit'}">${room<0?'−':''}${eur(room)}</td></tr>
  <tr><td>Living space</td><td>${f.liv} m²</td></tr><tr><td>Type</td><td>${esc(f.type||'')}</td></tr><tr><td>Bedrooms</td><td>${f.beds||'?'}</td></tr></table>
  <a class="btn" href="https://www.google.com/search?q=${encodeURIComponent('funda '+f.a+' '+f.t)}" target="_blank" rel="noopener">Find it on Funda (Google search) ↗</a>
- <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>`;
+ <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+ ${mvBtn(f)}</div>`;
 }
 const diamond=L.divIcon({className:'',html:'<svg width="18" height="18" viewBox="-9 -9 18 18"><rect x="-5.5" y="-5.5" width="11" height="11" transform="rotate(45)" fill="#fff" stroke="#7a3ff2" stroke-width="3"/></svg>',iconSize:[18,18],iconAnchor:[9,9]});
 MO.forEach(f=>{
