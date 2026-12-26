@@ -21,6 +21,8 @@ Only `favorites.json` changes day to day. Set `updated` to today's date and list
 | `bg` | Back-yard size in m² if known, otherwise `null` |
 | `mv` | `true` if the house is also in the makelaar's Move.nl search, `false` if not, `null` if not checked yet. The map draws a purple ring around `true` pins and lets you filter on it |
 
+`moveOnly` lists the listings in the makelaar's Move.nl search that aren't Funda favorites (fields `a`, `pc`, `t`, `price`, `von` (price includes transfer costs), `liv`, `beds`, `type`, `wasFav` (was a Funda favorite before)), and `moveChecked` is the date that list was read. The map shows them as purple diamonds and hides any that have since become a favorite. Daily updates leave both as they are.
+
 `budget` is the price ceiling in euros (currently 1000000). Keep the yard details and `mv` from the previous version for houses that are still favorites, and drop houses that are no longer favorites.
 
 Browse Funda politely: one page at a time, at least 10 seconds apart, at most about 20–25 page loads an hour and 40 a day, and stop at the first sign of blocking (403, "Access Denied" or a CAPTCHA).

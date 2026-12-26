@@ -688,6 +688,7 @@ html,body{margin:0;height:100%;font:15px/1.45 system-ui,-apple-system,"Segoe UI"
 .pop a.btn{display:block;text-align:center;padding:8px;border-radius:8px;background:var(--star);color:#fff!important;text-decoration:none;font-weight:600;margin-top:6px}
 .pop a.alt{background:#fff;color:var(--star)!important;border:1px solid #ccd}
 .ring{width:12px;height:12px;border-radius:50%;border:3px solid #7a3ff2;background:#fff;flex:none}
+.dia{width:11px;height:11px;border:3px solid #7a3ff2;background:#fff;transform:rotate(45deg);flex:none;margin:0 1px}
 .sub{font-size:12px;font-weight:600;color:var(--mute);margin:8px 0 2px;text-transform:uppercase;letter-spacing:.03em}
 .mv{display:inline-block;font-size:12px;font-weight:600;color:#7a3ff2;border:1px solid #7a3ff2;border-radius:10px;padding:0 7px;margin-left:4px}
 .approx{font-size:12px;color:var(--over);margin:0 0 6px}
@@ -717,7 +718,9 @@ html,body{margin:0;height:100%;font:15px/1.45 system-ui,-apple-system,"Segoe UI"
 {
 (async()=>{
 const R=await fetch('favorites.json?v='+Date.now()).then(r=>r.json());const PCS=await fetch('postcodes.json').then(r=>r.json());
-const FAVS=R.favorites;FAVS.forEach(f=>{const p=PCS[f.pc]||[52.33,5.12];f.lat=p[0];f.lon=p[1]});
+const FAVS=R.favorites;const nk=(a,pc)=>a.toLowerCase().replace(/[^a-z0-9]/g,'')+pc;const FK=new Set(FAVS.map(f=>nk(f.a,f.pc)));
+const MO=(R.moveOnly||[]).filter(m=>!FK.has(nk(m.a,m.pc)));MO.forEach(m=>m.isMo=true);const ALL=FAVS.concat(MO);
+ALL.forEach(f=>{const p=PCS[f.pc]||[52.33,5.12];f.lat=p[0];f.lon=p[1]});
 const BUDGET=R.budget||1000000;
 const BK=BUDGET>=1e6?'€'+(BUDGET/1e6).toLocaleString('en-US')+'M':'€'+(BUDGET/1000).toLocaleString('en-US')+'k';
 const CATS=[
@@ -730,6 +733,7 @@ const SRC=[
  {k:'mv',n:'Also in the Move.nl search',ring:true},
  {k:'fo',n:'Funda only',ring:false}];
 const src=f=>f.mv===true?'mv':'fo';
+const MOC='#7a3ff2';
 const cat=f=>f.price>BUDGET?'over':f.yard==='yes'?'yes':f.yard==='likely'?'likely':f.yard==='no'?'no':'unk';
 const eur=n=>'€'+Math.abs(n).toLocaleString('en-US');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -741,7 +745,8 @@ L.control.layers({'Street map (PDOK)':brt,'OpenStreetMap':osm,'Aerial photo (PDO
 const star=L.divIcon({className:'',html:'<svg width="30" height="30" viewBox="-15 -15 30 30"><path d="M0,-13 3.8,-4 13,-4 5.6,2 8.4,11.5 0,6 -8.4,11.5 -5.6,2 -13,-4 -3.8,-4Z" fill="#1240e0" stroke="#fff" stroke-width="2"/></svg>',iconSize:[30,30],iconAnchor:[15,15]});
 L.marker([52.3088,5.0425],{icon:star,zIndexOffset:1000}).addTo(map).bindTooltip('Weesp station (approximate)');
 const pins=L.layerGroup().addTo(map);const show={};CATS.concat(SRC).forEach(c=>show[c.k]=true);
-function refresh(){FAVS.forEach(f=>{const on=show[f.c]&&show[f.s];if(on&&!pins.hasLayer(f.m))pins.addLayer(f.m);if(!on&&pins.hasLayer(f.m))pins.removeLayer(f.m)})}
+show.mo=true;
+function refresh(){ALL.forEach(f=>{const on=f.isMo?show.mo:show[f.c]&&show[f.s];if(on&&!pins.hasLayer(f.m))pins.addLayer(f.m);if(!on&&pins.hasLayer(f.m))pins.removeLayer(f.m)})}
 function popup(f){
  const c=CATS.find(x=>x.k===f.c),room=BUDGET-f.price;
  const yard=f.bg?f.bg+' m² back yard':f.yard==='likely'?'Garden all round, size not listed':f.yard==='nc'?'Not checked yet':'Size not listed';
@@ -755,22 +760,37 @@ function popup(f){
  <a class="btn" href="${f.u}" target="_blank" rel="noopener">Open listing on Funda ↗</a>
  <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>`;
 }
+function popMo(f){
+ const room=BUDGET-f.price,q=encodeURIComponent(f.a+', '+f.pc+' '+f.t+', Netherlands');
+ return `<div class="pop"><h3>${esc(f.a)}</h3><p class="w">${f.pc} ${esc(f.t)} · <span style="color:${MOC};font-weight:600">Move.nl search only</span></p>
+ ${f.exact?'':'<p class="approx">Pin placed by postcode area; exact address not found.</p>'}
+ <p style="margin:0 0 6px;font-size:13px">In the makelaar's Move.nl search but not in your Funda favorites${f.wasFav?' (it was a favorite before and is on the Dropped tab)':''}. Garden not checked yet.</p>
+ <table><tr><td>Asking price</td><td><b>${eur(f.price)}</b>${f.von?' v.o.n.':''}</td></tr><tr><td>Room to bid</td><td style="color:${room<0?'#d2412f':'inherit'}">${room<0?'−':''}${eur(room)}</td></tr>
+ <tr><td>Living space</td><td>${f.liv} m²</td></tr><tr><td>Type</td><td>${esc(f.type||'')}</td></tr><tr><td>Bedrooms</td><td>${f.beds||'?'}</td></tr></table>
+ <a class="btn" href="https://www.google.com/search?q=${encodeURIComponent('funda '+f.a+' '+f.t)}" target="_blank" rel="noopener">Find it on Funda (Google search) ↗</a>
+ <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>`;
+}
+const diamond=L.divIcon({className:'',html:'<svg width="18" height="18" viewBox="-9 -9 18 18"><rect x="-5.5" y="-5.5" width="11" height="11" transform="rotate(45)" fill="#fff" stroke="#7a3ff2" stroke-width="3"/></svg>',iconSize:[18,18],iconAnchor:[9,9]});
+MO.forEach(f=>{
+ f.m=L.marker([f.lat,f.lon],{icon:diamond,opacity:.75}).bindPopup(()=>popMo(f),{maxWidth:300,autoPanPaddingTopLeft:L.point(innerWidth>600?400:20,20)}).bindTooltip(`${f.a}, ${eur(f.price)} (Move.nl only)`);
+ pins.addLayer(f.m);
+});
 FAVS.forEach(f=>{
  f.c=cat(f);f.s=src(f);const col=CATS.find(x=>x.k===f.c).c;
  f.m=L.circleMarker([f.lat,f.lon],{radius:f.s==='mv'?9:8,color:f.s==='mv'?'#7a3ff2':'#fff',weight:f.s==='mv'?3.5:2,fillColor:col,fillOpacity:.95,dashArray:'3 3'}).bindPopup(()=>popup(f),{maxWidth:300,autoPanPaddingTopLeft:L.point(innerWidth>600?400:20,20)}).bindTooltip(`${f.a}, ${eur(f.price)}`);
  pins.addLayer(f.m);
 });
-document.getElementById('intro').textContent=`${FAVS.length} houses from your Funda favorites, updated ${new Date(R.updated+'T12:00').toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric'})}. Click a pin for details and links. Budget: ${BK}.`;
+document.getElementById('intro').textContent=`${FAVS.length} houses from your Funda favorites${MO.length?` plus ${MO.length} more from the makelaar's Move.nl search`:''}, updated ${new Date(R.updated+'T12:00').toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric'})}. Click a pin for details and links. Budget: ${BK}.`;
 document.getElementById('legend').innerHTML=CATS.map(c=>`<label><input type="checkbox" checked data-k="${c.k}"><span class="dot" style="background:${c.c}"></span>${c.n} (${FAVS.filter(f=>f.c===c.k).length})</label>`).join('');
-document.getElementById('legend2').innerHTML=SRC.map(c=>`<label><input type="checkbox" checked data-k="${c.k}">${c.ring?'<span class="ring"></span>':'<span class="dot" style="background:#8b929a"></span>'}${c.n} (${FAVS.filter(f=>f.s===c.k).length})</label>`).join('');
+document.getElementById('legend2').innerHTML=SRC.map(c=>`<label><input type="checkbox" checked data-k="${c.k}">${c.ring?'<span class="ring"></span>':'<span class="dot" style="background:#8b929a"></span>'}${c.n} (${FAVS.filter(f=>f.s===c.k).length})</label>`).join('')+(MO.length?`<label><input type="checkbox" checked data-k="mo"><span class="dia"></span>In Move.nl search, not a Funda favorite (${MO.length})</label>`:'');
 ['legend','legend2'].forEach(id=>document.getElementById(id).addEventListener('change',e=>{show[e.target.dataset.k]=e.target.checked;refresh()}));
 const pn=document.getElementById('panel');document.getElementById('tg').onclick=e=>{pn.classList.toggle('min');e.target.textContent=pn.classList.contains('min')?'show':'hide'};
-map.fitBounds(L.latLngBounds(FAVS.map(f=>[f.lat,f.lon])).pad(0.08));
+map.fitBounds(L.latLngBounds(ALL.map(f=>[f.lat,f.lon])).pad(0.08));
 let cache={};try{cache=JSON.parse(localStorage.getItem('fundaGeo')||'{}')}catch(e){}
 const st=document.getElementById('status');
 (async()=>{
  let ok=0,fail=0;
- for(const f of FAVS){
+ for(const f of ALL){
   const key=f.a+'|'+f.pc;
   let hit=cache[key];
   if(!hit){
@@ -782,8 +802,8 @@ const st=document.getElementById('status');
    }catch(e){}
    if(hit){cache[key]=hit}
   }
-  if(hit){f.lat=hit[0];f.lon=hit[1];f.exact=true;f.m.setLatLng(hit);f.m.setStyle({dashArray:null});ok++}else fail++;
-  st.textContent=`Exact addresses found: ${ok} of ${FAVS.length}`+(fail?` (${fail} placed by postcode area, shown with a dashed edge)`:'');
+  if(hit){f.lat=hit[0];f.lon=hit[1];f.exact=true;f.m.setLatLng(hit);if(f.m.setStyle)f.m.setStyle({dashArray:null});else f.m.setOpacity(1);ok++}else fail++;
+  st.textContent=`Exact addresses found: ${ok} of ${ALL.length}`+(fail?` (${fail} placed by postcode area, shown with a dashed edge or faded)`:'');
  }
  try{localStorage.setItem('fundaGeo',JSON.stringify(cache))}catch(e){}
  if(!ok)st.textContent='Couldn’t reach the address service, so pins are placed by postcode area (dashed edge). Check your internet connection and reload.';
