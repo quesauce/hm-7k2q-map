@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "budget": 900000,
+ "budget": 1000000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
   {
@@ -14,7 +14,8 @@
    "beds": 5,
    "lab": "A+++",
    "yard": "no",
-   "bg": 36
+   "bg": 36,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-antoni-van-leeuwenhoekweg-39/44651676/",
@@ -27,7 +28,8 @@
    "beds": 4,
    "lab": "C",
    "yard": "no",
-   "bg": 63
+   "bg": 63,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-lisztlaan-2/44606602/",
@@ -40,7 +42,8 @@
    "beds": 5,
    "lab": "B",
    "yard": "yes",
-   "bg": 102
+   "bg": 102,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-juliana-van-stolberglaan-24/44619428/",
@@ -53,7 +56,8 @@
    "beds": 4,
    "lab": "C",
    "yard": "unknown",
-   "bg": null
+   "bg": null,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/muiden/huis-de-kogge-5/44610655/",
@@ -66,7 +70,8 @@
    "beds": 4,
    "lab": "B",
    "yard": "no",
-   "bg": 94
+   "bg": 94,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-596/80908386/",
@@ -79,7 +84,8 @@
    "beds": 4,
    "lab": "B",
    "yard": "no",
-   "bg": 92
+   "bg": 92,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-komijnstraat-47/80999911/",
@@ -92,7 +98,8 @@
    "beds": 6,
    "lab": "A",
    "yard": "nc",
-   "bg": null
+   "bg": null,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-kouwenoordweg-6/44674511/",
@@ -105,7 +112,8 @@
    "beds": 5,
    "lab": "A+",
    "yard": "nc",
-   "bg": null
+   "bg": null,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-komijnstraat-55/89753411/",
@@ -118,7 +126,8 @@
    "beds": 4,
    "lab": "A",
    "yard": "no",
-   "bg": 48
+   "bg": 48,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-437/80056653/",
@@ -131,7 +140,8 @@
    "beds": 4,
    "lab": "B",
    "yard": "no",
-   "bg": 63
+   "bg": 63,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-waarschapsstraat-1-c/43358909/",
@@ -144,7 +154,8 @@
    "beds": 3,
    "lab": "B",
    "yard": "no",
-   "bg": 88
+   "bg": 88,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-comeniuslaan-45/44549164/",
@@ -157,7 +168,8 @@
    "beds": 4,
    "lab": "E",
    "yard": "yes",
-   "bg": 140
+   "bg": 140,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-goeman-borgesiuslaan-34/44684331/",
@@ -170,7 +182,8 @@
    "beds": 3,
    "lab": "E",
    "yard": "no",
-   "bg": 90
+   "bg": 90,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-singel-53/44604510/",
@@ -183,7 +196,8 @@
    "beds": 3,
    "lab": "E",
    "yard": "yes",
-   "bg": 261
+   "bg": 261,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-galerij-11/44575951/",
@@ -196,7 +210,8 @@
    "beds": 4,
    "lab": "A",
    "yard": "yes",
-   "bg": 240
+   "bg": 240,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-heemskerklaan-35/44607461/",
@@ -209,7 +224,8 @@
    "beds": 4,
    "lab": "C",
    "yard": "no",
-   "bg": 66
+   "bg": 66,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/muiden/huis-achterlader-10/44504072/",
@@ -222,7 +238,8 @@
    "beds": 4,
    "lab": "A+++",
    "yard": "no",
-   "bg": 61
+   "bg": 61,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/diemen/huis-groote-peel-40/44663952/",
@@ -235,7 +252,8 @@
    "beds": 4,
    "lab": "B",
    "yard": "no",
-   "bg": 50
+   "bg": 50,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/muiderberg/huis-eikenlaan-40/44666615/",
@@ -248,7 +266,8 @@
    "beds": 3,
    "lab": "F",
    "yard": "no",
-   "bg": 77
+   "bg": 77,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-76/44690304/",
@@ -261,7 +280,8 @@
    "beds": 4,
    "lab": "A+",
    "yard": "no",
-   "bg": 74
+   "bg": 74,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-gooise-kant-298/80057032/",
@@ -274,7 +294,8 @@
    "beds": 4,
    "lab": "A",
    "yard": "unknown",
-   "bg": null
+   "bg": null,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-442/80055755/",
@@ -287,7 +308,8 @@
    "beds": 4,
    "lab": "A",
    "yard": "unknown",
-   "bg": null
+   "bg": null,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-van-lijndenlaan-29/44680585/",
@@ -300,7 +322,8 @@
    "beds": 5,
    "lab": "B",
    "yard": "nc",
-   "bg": null
+   "bg": null,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-de-dennen-138/44586918/",
@@ -313,7 +336,8 @@
    "beds": 3,
    "lab": "A",
    "yard": "unknown",
-   "bg": null
+   "bg": null,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-melkweg-6-a/44530976/",
@@ -326,7 +350,8 @@
    "beds": 3,
    "lab": "B",
    "yard": "no",
-   "bg": 17
+   "bg": 17,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-kousenbandstraat-51/44660187/",
@@ -339,7 +364,8 @@
    "beds": 4,
    "lab": "A+",
    "yard": "no",
-   "bg": 69
+   "bg": 69,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-waarschapsstraat-158/44667112/",
@@ -352,7 +378,8 @@
    "beds": 4,
    "lab": "A",
    "yard": "no",
-   "bg": 72
+   "bg": 72,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-krombekstraat-93/80969833/",
@@ -365,7 +392,8 @@
    "beds": 5,
    "lab": "A+",
    "yard": "no",
-   "bg": 90
+   "bg": 90,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-kantershof-613/44516836/",
@@ -378,7 +406,8 @@
    "beds": 5,
    "lab": "A",
    "yard": "unknown",
-   "bg": null
+   "bg": null,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/amsterdam/huis-spankerenkade-9/44538338/",
@@ -391,7 +420,8 @@
    "beds": 5,
    "lab": "A",
    "yard": "no",
-   "bg": 61
+   "bg": 61,
+   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/bussum/huis-molenlaan-20/80904937/",
@@ -404,7 +434,8 @@
    "beds": 6,
    "lab": "A",
    "yard": "no",
-   "bg": 24
+   "bg": 24,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/muiden/huis-muyderban-14/44579502/",
@@ -417,7 +448,8 @@
    "beds": 4,
    "lab": "A",
    "yard": "no",
-   "bg": 50
+   "bg": 50,
+   "mv": true
   },
   {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-waarschapsstraat-150/44477488/",
@@ -430,7 +462,8 @@
    "beds": 4,
    "lab": "B",
    "yard": "no",
-   "bg": 58
+   "bg": 58,
+   "mv": true
   }
  ]
 }

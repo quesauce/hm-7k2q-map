@@ -687,6 +687,9 @@ html,body{margin:0;height:100%;font:15px/1.45 system-ui,-apple-system,"Segoe UI"
 .pop td{padding:1px 10px 1px 0;vertical-align:top}.pop td:first-child{color:var(--mute)}
 .pop a.btn{display:block;text-align:center;padding:8px;border-radius:8px;background:var(--star);color:#fff!important;text-decoration:none;font-weight:600;margin-top:6px}
 .pop a.alt{background:#fff;color:var(--star)!important;border:1px solid #ccd}
+.ring{width:12px;height:12px;border-radius:50%;border:3px solid #7a3ff2;background:#fff;flex:none}
+.sub{font-size:12px;font-weight:600;color:var(--mute);margin:8px 0 2px;text-transform:uppercase;letter-spacing:.03em}
+.mv{display:inline-block;font-size:12px;font-weight:600;color:#7a3ff2;border:1px solid #7a3ff2;border-radius:10px;padding:0 7px;margin-left:4px}
 .approx{font-size:12px;color:var(--over);margin:0 0 6px}
 @media(max-width:600px){.panel{left:10px;top:auto;bottom:22px}.toggle{display:inline}.panel.min .body{display:none}}
 </style>
@@ -698,6 +701,8 @@ html,body{margin:0;height:100%;font:15px/1.45 system-ui,-apple-system,"Segoe UI"
 <div class="body">
 <p id="intro">Loading your favorites…</p>
 <div id="legend"></div>
+<div class="sub">Makelaar's Move.nl search</div>
+<div id="legend2"></div>
 <div id="status">Placing pins on exact addresses…</div>
 </div>
 </div>
@@ -713,13 +718,18 @@ html,body{margin:0;height:100%;font:15px/1.45 system-ui,-apple-system,"Segoe UI"
 (async()=>{
 const R=await fetch('favorites.json?v='+Date.now()).then(r=>r.json());const PCS=await fetch('postcodes.json').then(r=>r.json());
 const FAVS=R.favorites;FAVS.forEach(f=>{const p=PCS[f.pc]||[52.33,5.12];f.lat=p[0];f.lon=p[1]});
-const BUDGET=R.budget||900000;
+const BUDGET=R.budget||1000000;
+const BK=BUDGET>=1e6?'€'+(BUDGET/1e6).toLocaleString('en-US')+'M':'€'+(BUDGET/1000).toLocaleString('en-US')+'k';
 const CATS=[
  {k:'yes',n:'Yard 100 m²+ confirmed',c:'#2f8f4e'},
  {k:'likely',n:'Yard likely 100 m²+',c:'#1f8a9a'},
  {k:'unk',n:'Yard size not checked',c:'#d99a1e'},
  {k:'no',n:'Yard under 100 m²',c:'#8b929a'},
- {k:'over',n:'Over €900k budget',c:'#d2412f'}];
+ {k:'over',n:'Over '+BK+' budget',c:'#d2412f'}];
+const SRC=[
+ {k:'mv',n:'Also in the Move.nl search',ring:true},
+ {k:'fo',n:'Funda only',ring:false}];
+const src=f=>f.mv===true?'mv':'fo';
 const cat=f=>f.price>BUDGET?'over':f.yard==='yes'?'yes':f.yard==='likely'?'likely':f.yard==='no'?'no':'unk';
 const eur=n=>'€'+Math.abs(n).toLocaleString('en-US');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -730,27 +740,30 @@ const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:
 L.control.layers({'Street map (PDOK)':brt,'OpenStreetMap':osm,'Aerial photo (PDOK)':air},null,{position:'topright',collapsed:false}).addTo(map);
 const star=L.divIcon({className:'',html:'<svg width="30" height="30" viewBox="-15 -15 30 30"><path d="M0,-13 3.8,-4 13,-4 5.6,2 8.4,11.5 0,6 -8.4,11.5 -5.6,2 -13,-4 -3.8,-4Z" fill="#1240e0" stroke="#fff" stroke-width="2"/></svg>',iconSize:[30,30],iconAnchor:[15,15]});
 L.marker([52.3088,5.0425],{icon:star,zIndexOffset:1000}).addTo(map).bindTooltip('Weesp station (approximate)');
-const layers={};CATS.forEach(c=>layers[c.k]=L.layerGroup().addTo(map));
+const pins=L.layerGroup().addTo(map);const show={};CATS.concat(SRC).forEach(c=>show[c.k]=true);
+function refresh(){FAVS.forEach(f=>{const on=show[f.c]&&show[f.s];if(on&&!pins.hasLayer(f.m))pins.addLayer(f.m);if(!on&&pins.hasLayer(f.m))pins.removeLayer(f.m)})}
 function popup(f){
  const c=CATS.find(x=>x.k===f.c),room=BUDGET-f.price;
  const yard=f.bg?f.bg+' m² back yard':f.yard==='likely'?'Garden all round, size not listed':f.yard==='nc'?'Not checked yet':'Size not listed';
  const q=encodeURIComponent(f.a+', '+f.pc+' '+f.t+', Netherlands');
- return `<div class="pop"><h3>${esc(f.a)}</h3><p class="w">${f.pc} ${esc(f.t)} · <span style="color:${c.c};font-weight:600">${c.n}</span></p>
+ return `<div class="pop"><h3>${esc(f.a)}</h3><p class="w">${f.pc} ${esc(f.t)} · <span style="color:${c.c};font-weight:600">${c.n}</span>${f.mv===true?'<span class="mv">On Move.nl</span>':''}</p>
  ${f.exact?'':'<p class="approx">Pin placed by postcode area; exact address not found.</p>'}
  <table><tr><td>Asking price</td><td><b>${eur(f.price)}</b></td></tr><tr><td>Room to bid</td><td style="color:${room<0?'#d2412f':'inherit'}">${room<0?'−':''}${eur(room)}</td></tr>
  <tr><td>Living space</td><td>${f.liv} m²</td></tr><tr><td>Plot</td><td>${f.plot.toLocaleString('en-US')} m²</td></tr><tr><td>Yard</td><td>${yard}</td></tr>
- <tr><td>Bedrooms</td><td>${f.beds}</td></tr><tr><td>Energy label</td><td>${f.lab||'Not listed'}</td></tr></table>
+ <tr><td>Bedrooms</td><td>${f.beds}</td></tr><tr><td>Energy label</td><td>${f.lab||'Not listed'}</td></tr>
+ <tr><td>Move.nl search</td><td>${f.mv===true?'Yes, also in the makelaar\'s search':f.mv===false?'No':'Not checked yet'}</td></tr></table>
  <a class="btn" href="${f.u}" target="_blank" rel="noopener">Open listing on Funda ↗</a>
  <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>`;
 }
 FAVS.forEach(f=>{
- f.c=cat(f);const col=CATS.find(x=>x.k===f.c).c;
- f.m=L.circleMarker([f.lat,f.lon],{radius:8,color:'#fff',weight:2,fillColor:col,fillOpacity:.95,dashArray:'3 3'}).bindPopup(()=>popup(f),{maxWidth:300,autoPanPaddingTopLeft:L.point(innerWidth>600?400:20,20)}).bindTooltip(`${f.a}, ${eur(f.price)}`);
- layers[f.c].addLayer(f.m);
+ f.c=cat(f);f.s=src(f);const col=CATS.find(x=>x.k===f.c).c;
+ f.m=L.circleMarker([f.lat,f.lon],{radius:f.s==='mv'?9:8,color:f.s==='mv'?'#7a3ff2':'#fff',weight:f.s==='mv'?3.5:2,fillColor:col,fillOpacity:.95,dashArray:'3 3'}).bindPopup(()=>popup(f),{maxWidth:300,autoPanPaddingTopLeft:L.point(innerWidth>600?400:20,20)}).bindTooltip(`${f.a}, ${eur(f.price)}`);
+ pins.addLayer(f.m);
 });
-document.getElementById('intro').textContent=`${FAVS.length} houses from your Funda favorites, updated ${new Date(R.updated+'T12:00').toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric'})}. Click a pin for details and links. Budget: €${(BUDGET/1000).toLocaleString('en-US')}k.`;
+document.getElementById('intro').textContent=`${FAVS.length} houses from your Funda favorites, updated ${new Date(R.updated+'T12:00').toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric'})}. Click a pin for details and links. Budget: ${BK}.`;
 document.getElementById('legend').innerHTML=CATS.map(c=>`<label><input type="checkbox" checked data-k="${c.k}"><span class="dot" style="background:${c.c}"></span>${c.n} (${FAVS.filter(f=>f.c===c.k).length})</label>`).join('');
-document.getElementById('legend').addEventListener('change',e=>{const k=e.target.dataset.k;e.target.checked?layers[k].addTo(map):map.removeLayer(layers[k])});
+document.getElementById('legend2').innerHTML=SRC.map(c=>`<label><input type="checkbox" checked data-k="${c.k}">${c.ring?'<span class="ring"></span>':'<span class="dot" style="background:#8b929a"></span>'}${c.n} (${FAVS.filter(f=>f.s===c.k).length})</label>`).join('');
+['legend','legend2'].forEach(id=>document.getElementById(id).addEventListener('change',e=>{show[e.target.dataset.k]=e.target.checked;refresh()}));
 const pn=document.getElementById('panel');document.getElementById('tg').onclick=e=>{pn.classList.toggle('min');e.target.textContent=pn.classList.contains('min')?'show':'hide'};
 map.fitBounds(L.latLngBounds(FAVS.map(f=>[f.lat,f.lon])).pad(0.08));
 let cache={};try{cache=JSON.parse(localStorage.getItem('fundaGeo')||'{}')}catch(e){}
