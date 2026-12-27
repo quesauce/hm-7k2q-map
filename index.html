@@ -756,7 +756,7 @@ function popup(f){
  return `<div class="pop"><h3>${esc(f.a)}</h3><p class="w">${f.pc} ${esc(f.t)} · <span style="color:${c.c};font-weight:600">${c.n}</span>${f.mv===true?'<span class="mv">On Move.nl</span>':''}</p>
  ${f.exact?'':'<p class="approx">Pin placed by postcode area; exact address not found.</p>'}
  <table><tr><td>Asking price</td><td><b>${eur(f.price)}</b></td></tr><tr><td>Room to bid</td><td style="color:${room<0?'#d2412f':'inherit'}">${room<0?'−':''}${eur(room)}</td></tr>
- <tr><td>Living space</td><td>${f.liv} m²</td></tr><tr><td>Plot</td><td>${f.plot.toLocaleString('en-US')} m²</td></tr><tr><td>Yard</td><td>${yard}</td></tr>
+ <tr><td>Living space</td><td>${f.liv} m²</td></tr><tr><td>Plot</td><td>${f.plot == null ? 'not listed' : f.plot.toLocaleString('en-US') + ' m²'}</td></tr><tr><td>Yard</td><td>${yard}</td></tr>
  <tr><td>Bedrooms</td><td>${f.beds}</td></tr><tr><td>Energy label</td><td>${f.lab||'Not listed'}</td></tr>
  <tr><td>Move.nl search</td><td>${f.mv===true?'Yes, also in the makelaar\'s search':f.mv===false?'No':'Not checked yet'}</td></tr></table>
  <a class="btn" href="${f.u}" target="_blank" rel="noopener">Open listing on Funda ↗</a>
