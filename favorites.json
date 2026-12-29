@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "budget": 1000000,
  "source": "Funda favorites pages 1-3",
  "favorites": [
@@ -144,34 +144,6 @@
    "mv": true
   },
   {
-   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-komijnstraat-55/89753411/",
-   "a": "Komijnstraat 55",
-   "pc": "1104",
-   "t": "Amsterdam",
-   "price": 675000,
-   "liv": 142,
-   "plot": 148,
-   "beds": 4,
-   "lab": "A",
-   "yard": "no",
-   "bg": 48,
-   "mv": false
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-geerdinkhof-437/80056653/",
-   "a": "Geerdinkhof 437",
-   "pc": "1103",
-   "t": "Amsterdam",
-   "price": 700000,
-   "liv": 143,
-   "plot": 288,
-   "beds": 4,
-   "lab": "B",
-   "yard": "no",
-   "bg": 63,
-   "mv": false
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/weesp/huis-waarschapsstraat-1-c/43358909/",
    "a": "Waarschapsstraat 1-C",
    "pc": "1382",
@@ -214,20 +186,6 @@
    "mv": true
   },
   {
-   "u": "https://www.funda.nl/detail/koop/weesp/huis-singel-53/44604510/",
-   "a": "Singel 53",
-   "pc": "1381",
-   "t": "Weesp",
-   "price": 795000,
-   "liv": 141,
-   "plot": 431,
-   "beds": 3,
-   "lab": "E",
-   "yard": "yes",
-   "bg": 261,
-   "mv": true
-  },
-  {
    "u": "https://www.funda.nl/detail/koop/naarden/huis-galerij-11/44575951/",
    "a": "Galerij 11",
    "pc": "1411",
@@ -240,34 +198,6 @@
    "yard": "yes",
    "bg": 240,
    "mv": true
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/naarden/huis-heemskerklaan-35/44607461/",
-   "a": "Heemskerklaan 35",
-   "pc": "1412",
-   "t": "Naarden",
-   "price": 900000,
-   "liv": 127,
-   "plot": 340,
-   "beds": 4,
-   "lab": "C",
-   "yard": "no",
-   "bg": 66,
-   "mv": false
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/muiden/huis-achterlader-10/44504072/",
-   "a": "Achterlader 10",
-   "pc": "1398",
-   "t": "Muiden",
-   "price": 975000,
-   "liv": 144,
-   "plot": 159,
-   "beds": 4,
-   "lab": "A+++",
-   "yard": "no",
-   "bg": 61,
-   "mv": false
   },
   {
    "u": "https://www.funda.nl/detail/koop/diemen/huis-groote-peel-40/44663952/",
@@ -435,20 +365,6 @@
    "lab": "A",
    "yard": "unknown",
    "bg": null,
-   "mv": false
-  },
-  {
-   "u": "https://www.funda.nl/detail/koop/amsterdam/huis-spankerenkade-9/44538338/",
-   "a": "Spankerenkade 9",
-   "pc": "1107",
-   "t": "Amsterdam",
-   "price": 625000,
-   "liv": 128,
-   "plot": 130,
-   "beds": 5,
-   "lab": "A",
-   "yard": "no",
-   "bg": 61,
    "mv": false
   },
   {
